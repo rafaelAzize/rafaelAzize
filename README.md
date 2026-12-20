@@ -2,7 +2,7 @@
 
 **Desenvolvedor Full Stack** · Tecnologia e produtos digitais
 
-Atuo na **VENXIA**, desenvolvendo soluções digitais que conectam tecnologia, eficiência operacional e experiência do usuário.
+Desenvolvo soluções digitais que conectam tecnologia, eficiência operacional e experiência do usuário.
 
 ### Competências técnicas
 
@@ -12,4 +12,4 @@ Atuo na **VENXIA**, desenvolvendo soluções digitais que conectam tecnologia, e
 
 ---
 
-[VENXIA](https://venxia-page.vercel.app) · [Contato](mailto:rafael.azize9@gmail.com)
+[Contato](mailto:rafael.azize9@gmail.com)
